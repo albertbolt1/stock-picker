@@ -1,0 +1,25 @@
+generate_stocks:
+  description: >
+    Generate 10 promising Indian stocks across sectors.
+  expected_output: >
+    JSON list of stocks including name, ticker, sector, and reason.
+  agent: stock_generator
+
+
+research_stocks:
+  description: >
+    For the given list of stocks, gather financial information,
+    news, and sector outlook.
+  expected_output: >
+    Detailed research for each stock.
+  agent: research_agent
+
+
+evaluate_stocks:
+  description: >
+    Evaluate the researched stocks according to your investment philosophy.
+    Rank the top 3 stocks.
+  expected_output: >
+    Ranked list of best stocks and reasoning.
+
+  
